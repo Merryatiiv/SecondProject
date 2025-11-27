@@ -1,1 +1,1 @@
-# Second Project - Величанская Любовь
+# SecondProject - [Медведева Анжелика]
